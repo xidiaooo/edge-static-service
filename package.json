@@ -1,0 +1,20 @@
+{
+  "name": "edge-static-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static asset and mirror service with a websocket route.",
+  "main": "app.js",
+  "files": [
+    "app.js",
+    "facade.mjs",
+    "public/"
+  ],
+  "scripts": {
+    "start": "node app.js",
+    "links": "node app.js --links"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
